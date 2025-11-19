@@ -1,0 +1,218 @@
+/* General Styles */
+*{
+  margin: 0%;
+  padding: 0%;
+  box-sizing: border-box;
+}
+
+nav {
+  display: flex;
+  align-items: center;
+  padding: 20px;
+  background-color: rgb(173, 160, 160);
+
+
+}
+
+a {
+  color: rgb(255, 224, 224);
+  text-decoration: solid;
+  margin: 0 15px;
+  font-weight: bold;
+  background-color: rgb(8, 18, 37);
+  border: rgb(175, 230, 82);
+  padding: 10px 15px;
+  border-radius: 20px;
+
+}
+h1 ,h2{
+  color: rgb(220, 211, 211);
+  text-align: left;
+  background-color: rgb(122, 120, 120);
+}
+
+h3 {
+  text-align: left;
+  color: antiquewhite;
+}
+
+p {
+  color: rgb(255, 255, 255);
+  font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+  font-style: italic;
+  text-decoration: solid;
+  text-align: left;
+
+
+
+}
+
+body {
+  background-color: #0c5858;
+}
+
+a:hover{
+  background-color: grey;
+  border-radius: 1,2cm;
+  animation: infinite;
+  transform: translate(-5px);
+  
+}
+
+img {
+  align-items: center;
+   width: 300px;
+   height: 200px;
+   object-fit: scale-down;
+
+
+}
+
+
+ul {
+  text-align: center;
+}
+
+.artist-section {
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.artist-title {
+  margin-bottom: 20px;
+  font-size: 28px;
+}
+
+.secton-description {
+margin-bottom: 20px;
+color: #444;
+
+}
+
+.artist-card {
+margin-bottom: 25px;
+border-bottom: 1px;
+padding-bottom: 20px;
+
+}
+
+.artist-img {
+width: 250px;
+border-radius: 8px;
+display: block;
+margin-bottom: 10px;
+
+}
+
+.artist-name {
+  font-size: 22px;
+  color: #222;
+}
+
+.artist-bio {
+  color: #fdf7f7;
+}
+
+/* container that centers the form on the page */
+.enquiry-wrap {
+  display: flex;
+  justify-content: flex-start;
+  align-items: flex-start;
+  padding: 40px 20px;
+}
+
+/* main enquiry box */
+.enquiry-box {
+  width: 640px;
+  max-width: calc(100% - 40px);
+  background: linear-gradient(180deg, rgba(0,0,0,0.55), rgba(0,0,0,0.45));
+  border-radius: 12px;
+  padding: 28px 32px; 
+  box-shadow: 0 12px 30px rgba(0,0,0,0.45);
+  border: 1px solid rgba(255,255,255,0.06);
+  color: #fff;
+  font-family: Georgia, serif;
+}
+
+/* title */
+.enquiry-title {
+  margin: 0 0 18px;
+  font-size: 44px;
+  line-height: 1;
+color: #f07b7b;
+text-shadow: 0 2px 0 rgba(0,0,0,0.6); 
+}
+
+/* labels and inputs */
+.field-label {
+  display: block;
+  font-size: 16px;
+  color: rgba(255,255,255,0.85);
+  margin: 8px 0 6px;
+  opacity: 0.9;
+}
+
+.text-input,
+.text-area {
+  display: block;
+width: 100%;
+box-sizing: border-box;
+padding: 10px 12px;
+background: rgba(255,255,255,0.95);
+color: #222;
+border: 1px solid rgba(0,0,0,0.15);
+border-radius: 4px;
+font-size: 16px;
+margin-bottom: 12px;
+outline: none;
+}
+
+/* focus states */
+.text-input :focus,
+.text-area :focus {
+  box-shadow: 0 0 0 4px rgba(240,123,123,0.12);
+  border-color: rgba(240,123,123,0.06);
+
+}
+
+/* submit button */
+.submit-btn {
+
+  display: inline-block;
+  margin-top: 8px;
+  padding: 10px 18px;
+  font-size: 16px;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  background: linear-gradient(180deg,#ff7b88,#d94b66);
+  color: #fff;
+  box-shadow: 0 6px 18px rgba(217,75,102,0.25);
+}
+
+/* responsive tweaks for small screens */
+@media (max-width: 480px) {
+  .enquiry-box { padding: 18px; width: 100%; border-radius: 8px;}
+  .enquiry-title { font-size: 34px;}
+  .submit-btn { width: 100%;}
+}
+
+@media (max-width: 992px) {
+  .container {
+    padding-left: 15px;
+    padding-right: 15px;
+  }
+  
+}
+
+footer {
+padding: auto;
+margin-top: 20px;
+box-shadow: 0 -1px 3px;
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+text-shadow: 1px 1px 2px;
+align-items: center;
+display: flex;
+font-size: smaller;
+background-color: crimson;
+}
